@@ -49,7 +49,7 @@ function resolvePath(path) {
 
 const commands = {
 
-    "--help": () => {
+    "help": () => {
         return `
 Available commands:
 
@@ -59,7 +59,7 @@ Available commands:
   cat         Read a file
   pwd         Show current directory
   clear       Clear terminal
-  --help      Show available commands
+  help        Show available commands
 `;
     },
 
