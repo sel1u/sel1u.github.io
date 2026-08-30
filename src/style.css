@@ -1,0 +1,91 @@
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&display=swap');
+
+:root {
+    --bg: #080a0d;
+    --text: #d6d6d6;
+    --muted: #777;
+    --green: #39ff88;
+    --blue: #6ea8ff;
+    --border: #20242a;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+
+    font-family: "JetBrains Mono", monospace;
+
+    min-height: 100vh;
+}
+
+#terminal {
+    width: min(1000px, 90%);
+    margin: 0 auto;
+    padding: 70px 0;
+}
+
+.terminal-header {
+    margin-bottom: 40px;
+    font-size: 15px;
+}
+
+.prompt {
+    color: var(--green);
+}
+
+.path {
+    color: var(--muted);
+}
+
+#output {
+    min-height: 300px;
+}
+
+.input-line {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    font-size: 15px;
+}
+
+#command-input {
+    flex: 1;
+
+    background: transparent;
+    border: none;
+    outline: none;
+
+    color: var(--text);
+
+    font-family: inherit;
+    font-size: inherit;
+}
+
+@media (max-width: 600px) {
+
+    #terminal {
+        width: 92%;
+        padding: 40px 0;
+    }
+
+}
+.command-line {
+    margin-bottom: 8px;
+}
+
+.command-output {
+    margin: 0 0 18px 0;
+    color: var(--text);
+    font-family: inherit;
+    white-space: pre-wrap;
+}
+
+#output {
+    min-height: 0;
+}
