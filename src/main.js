@@ -2,8 +2,21 @@ import {
     executeCommand,
     getCurrentPath
 } from "./terminal/Commands.js";
+
 const input = document.getElementById("command-input");
 const output = document.getElementById("output");
+
+function printOutput(text) {
+    const result = document.createElement("pre");
+
+    result.className = "command-output";
+    result.textContent = text;
+
+    output.appendChild(result);
+}
+
+// Welcome message
+printOutput("Write 'help' to see the available commands.");
 
 input.focus();
 
@@ -22,15 +35,6 @@ function printCommand(command) {
     `;
 
     output.appendChild(line);
-}
-
-function printOutput(text) {
-    const result = document.createElement("pre");
-
-    result.className = "command-output";
-    result.textContent = text;
-
-    output.appendChild(result);
 }
 
 input.addEventListener("keydown", (event) => {

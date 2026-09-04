@@ -66,25 +66,29 @@ Available commands:
     whoami: () => {
         return "0xsel1u";
     },
-
+    
     pwd: () => {
         return getPromptPath();
     },
 
     ls: () => {
 
-        if (!currentDirectory.children) {
-            return "";
-        }
+    if (currentDirectory.content) {
+        return currentDirectory.content;
+    }
 
-        return Object.values(currentDirectory.children)
-            .map(item => {
-                return item.type === "directory"
-                    ? `${item.name}/`
-                    : item.name;
-            })
-            .join("\n");
-    },
+    if (!currentDirectory.children) {
+        return "";
+    }
+
+    return Object.values(currentDirectory.children)
+        .map(item => {
+            return item.type === "directory"
+                ? `${item.name}/`
+                : item.name;
+        })
+        .join("\n");
+},
 
     cd: (args) => {
 

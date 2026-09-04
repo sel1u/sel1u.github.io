@@ -3,78 +3,146 @@ const filesystem = {
     name: "~",
 
     children: {
+
         about: {
+    type: "directory",
+    name: "about",
+
+    content: `// PROFILE
+
+About
+
+I'm a final-year Computer Science student at Misr University for Science and Technology, building a focused path into cybersecurity with a strong interest in offensive security and web application security. I enjoy understanding how applications are built, identifying where their assumptions break, and turning that understanding into practical security skills.
+
+My current focus is web application security, API testing, networking, and vulnerability research. I develop my skills through hands-on labs, CTFs, and practical projects, with a particular focus on learning how real-world vulnerabilities work rather than relying only on automated tools.
+
+EDUCATION
+
+faculty of Computer Science / Misr University for Science and Technology / Final Year 
+`
+},
+
+        skills: {
             type: "directory",
-            name: "about",
+            name: "skills",
 
-            children: {
-                "whoami.txt": {
-                    type: "file",
-                    content: `I'm 0xsel1u.
+             content: `// SKILLS
 
-Cybersecurity student.
-Interested in Linux, networks, web security and CTFs.`
-                }
-            }
-        },
+OFFENSIVE SECURITY
 
-        notes: {
-            type: "directory",
-            name: "notes",
-
-            children: {
-                "linux.txt": {
-                    type: "file",
-                    content: `Linux notes.
-
-Commands.
-Permissions.
-Processes.
-Networking.`
-                },
-
-                "web.txt": {
-                    type: "file",
-                    content: `Web Security notes.
-
-HTTP
-Authentication
+Web Application Security
+API Security
+Authentication & Authorization
+Access Control
+Business Logic Vulnerabilities
 SQL Injection
-XSS`
-                }
-            }
+XSS
+SSRF
+File Upload Vulnerabilities
+
+
+SECURITY TOOLS
+
+Burp Suite
+Nmap
+Wireshark
+Linux
+Git / GitHub
+
+
+PRACTICAL EXPERIENCE
+
+PortSwigger Web Security Academy
+TryHackMe
+Hack The Box
+CTFs`
+},
+
+       progress: {
+    type: "directory",
+    name: "progress",
+
+    content: `// PROGRESS
+
+CURRENT LEVEL
+
+Computer Science Student — Final Year
+Cybersecurity / Offensive Security
+
+
+CURRENTLY LEARNING
+
+Web Application Security
+API Security
+Advanced SQL Injection
+Authentication & Authorization
+Networking
+Linux
+
+
+PRACTICE
+
+PortSwigger Web Security Academy
+TryHackMe
+Hack The Box
+CTFs
+
+
+BUILDING
+
+Personal Security Portfolio
+Web Security Labs & Writeups
+Practical Cybersecurity Projects
+
+
+NEXT GOALS
+
+Complete Advanced Web Security Labs
+Strengthen Network Security Fundamentals
+Start Bug Bounty Hunting
+Work Toward eWAPT / eMAPT`
+},
+
+        programming: {
+            type: "directory",
+            name: "programming",
+
+            content: `// DEVELOPMENT
+LANGUAGES: c++, python, js, sql
+
+WEB DEVELOPMENT: html5, css3, js, responsive design
+
+DATABASE: sql, mysql
+
+TOOLS & TECHNOLOGIES: git, github, linux, vscode, vite, nps, node.js
+
+CURRENTLY IMPROVING: Backend Development / Database Design / API Development
+
+NEXT GOALS: Build Full-Stack Applications / Contribute to Open Source Projects / Learn Advanced JavaScript Frameworks`
         },
 
-        writeups: {
+        contacts: {
             type: "directory",
-            name: "writeups",
+            name: "contacts",
 
-            children: {
-                "example.txt": {
-                    type: "file",
-                    content: `CTF Writeup
+            content: `// CONTACTS
 
-Coming soon...`
-                }
-            }
-        },
+EMAIL
 
-        projects: {
-            type: "directory",
-            name: "projects",
+yousifsoliman105@gmail.com
 
-            children: {
-                "personal-blog.txt": {
-                    type: "file",
-                    content: `0xsel1u Personal Blog
+GITHUB
 
-Built with:
-HTML
-CSS
-JavaScript
-Vite`
-                }
-            }
+github.com/sel1u
+
+
+LINKEDIN
+
+https://www.linkedin.com/in/yousif-soliman-1a31b42a3/
+
+TRYHACKME
+
+https://tryhackme.com/p/sel1u`
         }
     }
 };
