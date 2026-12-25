@@ -1,4 +1,4 @@
-import filesystem from "./filesystem.js";
+import filesystem from "../data/filesystem.js";
 
 let currentDirectory = filesystem;
 let currentPath = [];

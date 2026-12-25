@@ -1,11 +1,27 @@
 import "./style.css";
-import { executeCommand, getCurrentPath } from "./Commands.js";
-import filesystem from "./filesystem.js";
+import { executeCommand, getCurrentPath } from "./terminal/Commands.js";
+import filesystem from "./data/filesystem.js";
 
 const input = document.getElementById("command-input");
 const output = document.getElementById("output");
 const promptPath = document.getElementById("prompt-path");
 const nav = document.getElementById("gui-nav");
+const guiButton = document.getElementById("gui-mode");
+const terminalButton = document.getElementById("terminal-mode");
+
+function selectMode(mode) {
+    document.body.classList.remove("mode-select", "mode-gui", "mode-terminal");
+    if (mode === "select") {
+        document.body.classList.remove("mode-gui", "mode-terminal");
+        return;
+    }
+
+    document.body.classList.add(`mode-${mode}`);
+    if (mode === "terminal") {
+        window.setTimeout(() => input?.focus(), 0);
+    }
+}
+
 
 const sections = [["about", "About", "⌁"], ["skills", "Skills", "◈"], ["progress", "Progress", "↗"], ["programming", "Programming", "⌘"], ["contacts", "Contacts", "✉"], ["terminal-panel", "Terminal", ">_"]];
 
@@ -44,16 +60,30 @@ function printCommand(command) {
 function syncPrompt() { promptPath.textContent = getCurrentPath(); }
 
 renderGui();
-printOutput("Welcome to 0xsel1u's interactive portfolio.\nWrite 'help' to see the available commands.");
+printOutput("Welcome to 0xsel1u's interactive portfolio.\nWrite 'help' to see the available commands.\nType 'gui' to open the visual interface or 'exit' to return to the mode selector.");
 syncPrompt();
-input.focus();
-document.addEventListener("click", () => input.focus());
+
+guiButton.addEventListener("click", () => selectMode("gui"));
+terminalButton.addEventListener("click", () => selectMode("terminal"));
 
 input.addEventListener("keydown", (event) => {
     if (event.key !== "Enter") return;
     const command = input.value.trim();
     if (!command) return;
     printCommand(command);
+
+    const normalizedCommand = command.toLowerCase();
+    if (normalizedCommand === "gui") {
+        input.value = "";
+        selectMode("gui");
+        return;
+    }
+    if (normalizedCommand === "exit") {
+        input.value = "";
+        selectMode("select");
+        return;
+    }
+
     const result = executeCommand(command);
     if (result === "__CLEAR__") output.innerHTML = "";
     else if (result) printOutput(result);
