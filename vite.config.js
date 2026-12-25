@@ -1,5 +1,6 @@
 import { defineConfig } from "vite";
 
 export default defineConfig({
-    base: "/",
+  // The site is hosted at the root of sel1u.github.io
+  base: "/",
 });

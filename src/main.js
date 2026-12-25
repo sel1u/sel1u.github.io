@@ -1,6 +1,6 @@
 import "./style.css";
-import { executeCommand, getCurrentPath } from "./terminal/Commands.js";
-import filesystem from "./data/filesystem.js";
+import { executeCommand, getCurrentPath } from "./Commands.js";
+import filesystem from "./filesystem.js";
 
 const input = document.getElementById("command-input");
 const output = document.getElementById("output");
