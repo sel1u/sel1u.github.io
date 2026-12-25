@@ -3,38 +3,32 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>0xsel1u</title>
-
-    <link rel="stylesheet" href="/src/style.css">
+    <meta name="theme-color" content="#080b0f">
+    <title>0xsel1u — Security Portfolio</title>
 </head>
-
 <body>
+    <div class="app-shell">
+        <aside class="sidebar">
+            <a class="brand" href="#top"><span class="brand-mark">0x</span><span><strong>sel1u</strong><small>security portfolio</small></span></a>
+            <div class="side-label">navigation</div>
+            <nav id="gui-nav" class="side-nav" aria-label="Portfolio navigation"></nav>
+            <div class="sidebar-footer"><span class="status-dot"></span><span>available for collaboration</span></div>
+        </aside>
 
-    <div id="terminal">
-
-        <div class="terminal-header">
-            <span class="prompt">0xsel1u@blog</span>
-            <span class="path">:~$</span>
-        </div>
-
-        <div id="output"></div>
-
-        <div class="input-line">
-            <span class="prompt">0xsel1u@blog</span>
-            <span class="path">:~$</span>
-
-            <input
-                type="text"
-                id="command-input"
-                autocomplete="off"
-                autofocus
-            >
-        </div>
-
+        <main id="top" class="main-content">
+            <header class="topbar"><div class="breadcrumbs"><span>~/portfolio</span><i>/</i><span id="current-section">home</span></div><div class="topbar-meta"><span class="live-dot"></span> SYSTEM ONLINE <span class="divider"></span> v1.0.0</div></header>
+            <section class="hero section-shell">
+                <div class="hero-copy"><p class="eyebrow"><span class="prompt-symbol">$</span> whoami</p><h1>Security-minded<br><em>builder.</em></h1><p class="hero-intro">A focused portfolio for offensive security, web application security, and practical software engineering.</p><div class="hero-actions"><a class="button button-primary" href="#terminal-panel">Open terminal <span>↗</span></a><a class="button button-ghost" href="#about">Explore profile <span>↓</span></a></div></div>
+                <div class="hero-widget terminal-card mini-terminal"><div class="window-bar"><span class="window-dots"><b></b><b></b><b></b></span><span>status.sh</span><span class="window-action">•••</span></div><div class="mini-terminal-body"><div><span class="terminal-green">➜</span> <span class="terminal-muted">~/portfolio</span> ./status.sh</div><div class="terminal-result"><span class="terminal-green">●</span> systems operational</div><div class="terminal-result"><span class="terminal-blue">↳</span> security research in progress</div><div class="terminal-result"><span class="terminal-purple">↳</span> new ideas compiling...</div><div class="cursor-line"><span class="terminal-green">➜</span> <span class="cursor"></span></div></div></div>
+            </section>
+            <section id="about" class="content-section section-shell"><div class="section-heading"><div><p class="eyebrow">01 / profile</p><h2>About <span>me.</span></h2></div><span class="heading-code">/about/index.md</span></div><div id="about-content" class="content-card prose-card"></div></section>
+            <section id="skills" class="content-section section-shell"><div class="section-heading"><div><p class="eyebrow">02 / capability map</p><h2>Skills <span>stack.</span></h2></div><span class="heading-code">/skills/manifest</span></div><div id="skills-content" class="content-card prose-card"></div></section>
+            <section class="split-sections section-shell"><div id="progress" class="content-section compact-section"><div class="section-heading"><div><p class="eyebrow">03 / trajectory</p><h2>Current <span>progress.</span></h2></div></div><div id="progress-content" class="content-card prose-card"></div></div><div id="programming" class="content-section compact-section"><div class="section-heading"><div><p class="eyebrow">04 / build log</p><h2>Programming <span>lab.</span></h2></div></div><div id="programming-content" class="content-card prose-card"></div></div></section>
+            <section id="contacts" class="content-section section-shell contact-section"><div class="section-heading"><div><p class="eyebrow">05 / open channel</p><h2>Let's <span>connect.</span></h2></div><span class="heading-code">/contacts/connect</span></div><div id="contacts-content" class="content-card prose-card"></div></section>
+            <section id="terminal-panel" class="content-section section-shell terminal-section"><div class="section-heading"><div><p class="eyebrow">06 / interactive layer</p><h2>Terminal <span>access.</span></h2></div><span class="heading-code">bash — interactive</span></div><div class="terminal-card full-terminal"><div class="window-bar"><span class="window-dots"><b></b><b></b><b></b></span><span>0xsel1u@portfolio:~</span><span class="window-action">⌁</span></div><div id="output" class="terminal-output"></div><div class="input-line"><span class="prompt">0xsel1u@portfolio</span><span class="path">:<span id="prompt-path">~</span>$</span><input type="text" id="command-input" autocomplete="off" autofocus aria-label="Terminal command input"></div></div><p class="terminal-hint">Try <code>help</code>, <code>ls</code>, <code>cd skills</code>, or <code>clear</code>.</p></section>
+            <footer class="site-footer section-shell"><span>© 2025 0xsel1u</span><span>built with curiosity <span class="footer-accent">✦</span></span><span>END OF TRANSMISSION_</span></footer>
+        </main>
     </div>
-
     <script type="module" src="/src/main.js"></script>
-
 </body>
 </html>
