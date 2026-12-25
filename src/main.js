@@ -11,19 +11,21 @@ const terminalButton = document.getElementById("terminal-mode");
 
 function selectMode(mode) {
     document.body.classList.remove("mode-select", "mode-gui", "mode-terminal");
+
     if (mode === "select") {
-        document.body.classList.remove("mode-gui", "mode-terminal");
+        window.scrollTo({ top: 0, behavior: "instant" });
         return;
     }
 
     document.body.classList.add(`mode-${mode}`);
+    window.scrollTo({ top: 0, behavior: "instant" });
+
     if (mode === "terminal") {
         window.setTimeout(() => input?.focus(), 0);
     }
 }
 
-
-const sections = [["about", "About", "⌁"], ["skills", "Skills", "◈"], ["progress", "Progress", "↗"], ["programming", "Programming", "⌘"], ["contacts", "Contacts", "✉"], ["terminal-panel", "Terminal", ">_"]];
+const sections = [["about", "About", "⌁"], ["skills", "Skills", "◈"], ["progress", "Progress", "↗"], ["programming", "Programming", "⌘"], ["contacts", "Contacts", "✉"]];
 
 function renderGui() {
     nav.innerHTML = sections.map(([id, label, icon], index) => `
@@ -65,6 +67,20 @@ syncPrompt();
 
 guiButton.addEventListener("click", () => selectMode("gui"));
 terminalButton.addEventListener("click", () => selectMode("terminal"));
+
+document.querySelectorAll("[data-mode-switch], [data-mode-home]").forEach((control) => {
+    control.addEventListener("click", (event) => {
+        event.preventDefault();
+        selectMode("select");
+    });
+});
+
+document.querySelectorAll("[data-open-mode]").forEach((control) => {
+    control.addEventListener("click", (event) => {
+        event.preventDefault();
+        selectMode(control.dataset.openMode);
+    });
+});
 
 input.addEventListener("keydown", (event) => {
     if (event.key !== "Enter") return;
