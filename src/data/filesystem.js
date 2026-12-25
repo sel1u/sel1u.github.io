@@ -133,16 +133,7 @@ yousifsoliman105@gmail.com
 
 GITHUB
 
-github.com/sel1u
-
-
-LINKEDIN
-
-https://www.linkedin.com/in/yousif-soliman-1a31b42a3/
-
-TRYHACKME
-
-https://tryhackme.com/p/sel1u`
+github.com/sel1u`
         }
     }
 };
