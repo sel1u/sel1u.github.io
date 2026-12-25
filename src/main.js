@@ -1,3 +1,4 @@
+import "./style.css";
 import { executeCommand, getCurrentPath } from "./terminal/Commands.js";
 import filesystem from "./data/filesystem.js";
 
