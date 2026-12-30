@@ -19,20 +19,28 @@
             </header>
 
             <div class="mode-options">
-                <button id="gui-mode" class="mode-card blue-pill" type="button">
-                    <span class="pill-label">01 / BLUE PILL</span>
-                    <strong>GUI MODE</strong>
-                    <small>Explore the visual interface.</small>
-                    <span class="mode-action">TAKE THE BLUE PILL <span aria-hidden="true">→</span></span>
-                </button>
 
-                <button id="terminal-mode" class="mode-card red-pill" type="button">
-                    <span class="pill-label">02 / RED PILL</span>
-                    <strong>TERMINAL MODE</strong>
-                    <small>Enter the command line.</small>
-                    <span class="mode-action">TAKE THE RED PILL <span aria-hidden="true">→</span></span>
-                </button>
-            </div>
+    <!-- RED PILL -->
+    <button id="terminal-mode" class="mode-card red-pill" type="button">
+        <span class="pill-label">01 / RED PILL</span>
+        <strong>TERMINAL MODE</strong>
+        <small>Enter the command line.</small>
+        <span class="mode-action">
+            TAKE THE RED PILL <span aria-hidden="true">→</span>
+        </span>
+    </button>
+
+    <!-- BLUE PILL -->
+    <button id="gui-mode" class="mode-card blue-pill" type="button">
+        <span class="pill-label">02 / BLUE PILL</span>
+        <strong>GUI MODE</strong>
+        <small>Explore the visual interface.</small>
+        <span class="mode-action">
+            TAKE THE BLUE PILL <span aria-hidden="true">→</span>
+        </span>
+    </button>
+
+</div>
 
             <p class="matrix-footer">WAKE UP, VISITOR. THE SYSTEM IS WAITING.</p>
         </div>
@@ -49,12 +57,13 @@
         <main id="top" class="main-content">
             <header class="topbar"><div class="breadcrumbs"><span>~/portfolio</span><i>/</i><span id="current-section">home</span></div><div class="topbar-meta"><span class="live-dot"></span> SYSTEM ONLINE <span class="divider"></span> v1.0.0 <button class="mode-switch" type="button" data-mode-switch>Switch mode ↗</button></div></header>
             <section class="hero section-shell">
-                <div class="hero-copy"><p class="eyebrow"><span class="prompt-symbol">$</span> whoami</p><h1>Security-minded<br><em>builder.</em></h1><p class="hero-intro">A focused portfolio for offensive security, web application security, and practical software engineering.</p><div class="hero-actions"><button class="button button-primary" type="button" data-open-mode="terminal">Open terminal <span>↗</span></button><a class="button button-ghost" href="#about">Explore profile <span>↓</span></a></div></div>
+                <div class="hero-copy"><p class="eyebrow"><span class="prompt-symbol">$</span> whoami</p><h1>Security-minded<br><em>builder.</em></h1><p class="hero-intro">A focused portfolio for offensive security, web application security, and practical software engineering.</p><div class="hero-actions"><button class="button button-primary" type="button" data-open-mode="terminal">Open terminal <span>↗</span></button><button class="button button-ghost" type="button" data-target="about">Explore profile <span>↓</span></button></div></div>
                 <div class="hero-widget terminal-card mini-terminal"><div class="window-bar"><span class="window-dots"><b></b><b></b><b></b></span><span>status.sh</span><span class="window-action">•••</span></div><div class="mini-terminal-body"><div><span class="terminal-green">➜</span> <span class="terminal-muted">~/portfolio</span> ./status.sh</div><div class="terminal-result"><span class="terminal-green">●</span> systems operational</div><div class="terminal-result"><span class="terminal-blue">↳</span> security research in progress</div><div class="terminal-result"><span class="terminal-purple">↳</span> new ideas compiling...</div><div class="cursor-line"><span class="terminal-green">➜</span> <span class="cursor"></span></div></div></div>
             </section>
             <section id="about" class="content-section section-shell"><div class="section-heading"><div><p class="eyebrow">01 / profile</p><h2>About <span>me.</span></h2></div><span class="heading-code">/about/index.md</span></div><div id="about-content" class="content-card prose-card"></div></section>
             <section id="skills" class="content-section section-shell"><div class="section-heading"><div><p class="eyebrow">02 / capability map</p><h2>Skills <span>stack.</span></h2></div><span class="heading-code">/skills/manifest</span></div><div id="skills-content" class="content-card prose-card"></div></section>
-            <section class="split-sections section-shell"><div id="progress" class="content-section compact-section"><div class="section-heading"><div><p class="eyebrow">03 / trajectory</p><h2>Current <span>progress.</span></h2></div></div><div id="progress-content" class="content-card prose-card"></div></div><div id="programming" class="content-section compact-section"><div class="section-heading"><div><p class="eyebrow">04 / build log</p><h2>Programming <span>lab.</span></h2></div></div><div id="programming-content" class="content-card prose-card"></div></div></section>
+            <section id="progress" class="content-section section-shell"><div class="section-heading"><div><p class="eyebrow">03 / trajectory</p><h2>Current <span>progress.</span></h2></div><span class="heading-code">/progress/roadmap</span></div><div id="progress-content" class="content-card prose-card"></div></section>
+            <section id="programming" class="content-section section-shell"><div class="section-heading"><div><p class="eyebrow">04 / build log</p><h2>Programming <span>lab.</span></h2></div><span class="heading-code">/programming/lab</span></div><div id="programming-content" class="content-card prose-card"></div></section>
             <section id="contacts" class="content-section section-shell contact-section"><div class="section-heading"><div><p class="eyebrow">05 / open channel</p><h2>Let's <span>connect.</span></h2></div><span class="heading-code">/contacts/connect</span></div><div id="contacts-content" class="content-card prose-card"></div></section>
             <section id="terminal-panel" class="content-section section-shell terminal-section"><div class="terminal-mode-toolbar"><a class="terminal-brand" href="#" data-mode-home aria-label="Return to mode selection"><span class="brand-mark">0x</span><span><strong>sel1u</strong><small>security portfolio</small></span></a><button class="mode-switch" type="button" data-mode-switch>Switch mode ↗</button></div><div class="section-heading"><div><p class="eyebrow">INTERACTIVE LAYER</p><h2>Terminal <span>access.</span></h2></div><span class="heading-code">bash — interactive</span></div><div class="terminal-card full-terminal"><div class="window-bar"><span class="window-dots"><b></b><b></b><b></b></span><span>0xsel1u@portfolio:~</span><span class="window-action">⌁</span></div><div id="output" class="terminal-output"></div><div class="input-line"><span class="prompt">0xsel1u@portfolio</span><span class="path">:<span id="prompt-path">~</span>$</span><input type="text" id="command-input" autocomplete="off" autofocus aria-label="Terminal command input"></div></div><p class="terminal-hint">Try <code>help</code>, <code>ls</code>, <code>cd skills</code>, or <code>clear</code>.</p></section>
             <footer class="site-footer section-shell"><span>© 2025 0xsel1u</span><span>built with curiosity <span class="footer-accent">✦</span></span><span>END OF TRANSMISSION_</span></footer>

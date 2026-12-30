@@ -1,17 +1,22 @@
-0xsel1u mode-switch update
+0xsel1u Multi-Page GUI Update
 
-Copy these files into the matching locations in your existing project, replacing only the matching files:
+Replace these files in your existing Vite project:
 - index.html
 - src/main.js
 - src/style.css
-- public/matrix-choice.webp
 
-Do not delete your other existing files in src/terminal (Parser.js, Prompt.js, Renderer.js, Terminal.js, etc.).
+Keep your existing files:
+- src/data/filesystem.js
+- src/terminal/Commands.js
+- package.json
+- vite.config.js
 
-Behavior:
-- GUI Mode uses the BLUE pill.
-- Terminal Mode uses the RED pill.
-- Switch mode returns to the Matrix choice screen from either interface.
-- Clicking the 0xsel1u brand returns to the Matrix choice screen.
-- The GUI no longer shows the terminal section or terminal navigation item.
-- The terminal view includes its own brand and Switch mode control.
+The GUI now displays one section at a time. The sidebar navigation switches between About, Skills, Progress, Programming, and Contacts. The Matrix mode selector and terminal mode are retained.
+
+Run locally:
+  npm run dev
+
+Build:
+  npm run build
+
+Note: main.js expects the existing filesystem module to export a default object with filesystem.children entries named about, skills, progress, programming, and contacts, each containing a content property.
